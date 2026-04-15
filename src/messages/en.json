@@ -1,0 +1,184 @@
+{
+  "metadata": {
+    "title": "Site Template",
+    "description": "Reusable Next.js starter with localization, SEO, reusable UI and external API integration patterns."
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "features": "Features",
+    "pricing": "Pricing",
+    "blog": "Blog",
+    "contacts": "Contacts"
+  },
+  "localeSwitcher": {
+    "label": "Language",
+    "ru": "RU",
+    "en": "EN"
+  },
+  "footer": {
+    "description": "A reusable Next.js frontend starter for content-driven websites backed by an external API.",
+    "rights": "All rights reserved."
+  },
+  "common": {
+    "highlightsTitle": "What this page can grow into",
+    "openPage": "Open page",
+    "goHome": "Back to home",
+    "skipToContent": "Skip to content"
+  },
+  "errors": {
+    "title": "Something went wrong",
+    "description": "An unexpected error happened while rendering this route.",
+    "retry": "Try again",
+    "globalTitle": "Application error",
+    "globalDescription": "A fatal error happened before the page could finish rendering."
+  },
+  "home": {
+    "eyebrow": "Universal Next Template",
+    "title": "A clean starter for multi-page websites with SEO and i18n",
+    "description": "Use this template as a neutral baseline for marketing websites, product frontends, documentation portals or any Next.js frontend powered by an external backend API.",
+    "primaryCta": "Explore features",
+    "secondaryCta": "Open contacts",
+    "gridTitle": "Included starter pages",
+    "gridDescription": "These pages are intentionally generic so you can adapt them to almost any brand or product.",
+    "cards": {
+      "about": {
+        "title": "About",
+        "description": "Tell the story of the product, company, team or platform behind the website."
+      },
+      "features": {
+        "title": "Features",
+        "description": "List key product capabilities, benefits, workflows and supporting content."
+      },
+      "pricing": {
+        "title": "Pricing",
+        "description": "Turn this into plans, packages, service tiers or commercial offerings."
+      },
+      "blog": {
+        "title": "Blog",
+        "description": "A flexible placeholder for articles, changelogs, announcements or newsroom content."
+      },
+      "contacts": {
+        "title": "Contacts",
+        "description": "Collect support channels, email addresses, social links or sales contact information."
+      }
+    }
+  },
+  "pages": {
+    "about": {
+      "eyebrow": "Starter page",
+      "title": "About the project",
+      "description": "Use this page to explain the purpose of the product, your company story, values or the problem you solve.",
+      "meta": {
+        "title": "About",
+        "description": "Starter about page for your company, project or product story."
+      },
+      "highlights": {
+        "first": {
+          "title": "Mission and positioning",
+          "description": "Explain why the product exists, who it is for and how it is different."
+        },
+        "second": {
+          "title": "Team or company profile",
+          "description": "Introduce founders, contributors, credentials and trust signals."
+        },
+        "third": {
+          "title": "Timeline or milestones",
+          "description": "Outline launches, achievements, roadmap markers or growth stages."
+        }
+      }
+    },
+    "features": {
+      "eyebrow": "Starter page",
+      "title": "Features and benefits",
+      "description": "Perfect for presenting product modules, competitive advantages, workflows or service capabilities.",
+      "meta": {
+        "title": "Features",
+        "description": "Starter features page for showcasing modules, value propositions and product capabilities."
+      },
+      "highlights": {
+        "first": {
+          "title": "Core functionality",
+          "description": "Describe the most important user-facing features or service outcomes."
+        },
+        "second": {
+          "title": "Use cases",
+          "description": "Show where the product fits, what problems it solves and who benefits."
+        },
+        "third": {
+          "title": "Supporting proof",
+          "description": "Add screenshots, metrics, testimonials or implementation examples."
+        }
+      }
+    },
+    "pricing": {
+      "eyebrow": "Starter page",
+      "title": "Pricing and plans",
+      "description": "A neutral page that can be adapted into SaaS plans, service packages, subscriptions or one-time offers.",
+      "meta": {
+        "title": "Pricing",
+        "description": "Starter pricing page for plans, packages and commercial offerings."
+      },
+      "highlights": {
+        "first": {
+          "title": "Plan comparison",
+          "description": "Lay out tiers, feature differences, limits and pricing logic."
+        },
+        "second": {
+          "title": "Buying information",
+          "description": "Add billing rules, contract terms, refunds or activation details."
+        },
+        "third": {
+          "title": "Trust and FAQ",
+          "description": "Answer common objections and clarify implementation or onboarding steps."
+        }
+      }
+    },
+    "blog": {
+      "eyebrow": "Starter page",
+      "title": "Blog or updates",
+      "description": "Use this section for articles, changelogs, announcements, newsletters or general content publishing.",
+      "meta": {
+        "title": "Blog",
+        "description": "Starter blog page for articles, updates and content publishing."
+      },
+      "highlights": {
+        "first": {
+          "title": "Editorial structure",
+          "description": "Organize posts by category, topic, product area or publication type."
+        },
+        "second": {
+          "title": "External API integration",
+          "description": "This page is ready to be connected to a CMS or your own backend later."
+        },
+        "third": {
+          "title": "SEO content strategy",
+          "description": "Use it to build search-focused landing pages and long-form articles."
+        }
+      }
+    },
+    "contacts": {
+      "eyebrow": "Starter page",
+      "title": "Contacts and support",
+      "description": "Place support channels, sales contacts, email addresses, community links or a simple contact form entry point here.",
+      "meta": {
+        "title": "Contacts",
+        "description": "Starter contacts page for support, sales and community links."
+      },
+      "highlights": {
+        "first": {
+          "title": "Support flow",
+          "description": "Add support email, ticketing links or live chat entry points."
+        },
+        "second": {
+          "title": "Sales and partnerships",
+          "description": "Use it for business inquiries, enterprise contact details and partner requests."
+        },
+        "third": {
+          "title": "Community links",
+          "description": "Connect Discord, Telegram, social platforms or discussion hubs."
+        }
+      }
+    }
+  }
+}
