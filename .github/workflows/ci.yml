@@ -9,7 +9,11 @@ on:
 
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    runs-on: >-
+      ${{ github.event_name == 'push' && github.actor == 'BF-GO' &&
+          vars.FI_HOME_CI == 'enabled' &&
+          fromJSON('["self-hosted","linux","x64","fi-home-01"]') ||
+          'ubuntu-latest' }}
 
     steps:
       - name: Checkout repository
